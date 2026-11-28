@@ -1,0 +1,7 @@
+out/
+*.class
+.idea/
+*.iml
+university_data.dat
+university_data.dat.tmp
+*.corrupt
